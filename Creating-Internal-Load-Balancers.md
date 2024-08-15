@@ -46,3 +46,26 @@ Set the following values, leave all other values at their defaults:
 
 Click Create.
 
+
+## Task 2. Configure instance templates and create instance groups
+A managed instance group uses an instance template to create a group of identical instances. Use these to create the backends of the Internal Load Balancer.
+
+Configure the instance templates
+An instance template is an API resource that you can use to create VM instances and managed instance groups. Instance templates define the machine type, boot disk image, subnet, labels, and other instance properties. Create an instance template for both subnets of the my-internal-app network.
+
+In the Console, navigate to Navigation menu > Compute Engine > Instance templates.
+
+Click Create instance template.
+
+For Name, type instance-template-1.
+
+For Location, Select Global.
+
+For Series, select E2.
+
+Click Advanced options.
+
+Click Networking.
+
+For Network tags, specify lb-backend
+
