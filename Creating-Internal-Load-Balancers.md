@@ -55,17 +55,17 @@ An instance template is an API resource that you can use to create VM instances 
 
 In the Console, navigate to Navigation menu > Compute Engine > Instance templates.
 
-Click Create instance template.
+* Click Create instance template.
 
-For Name, type instance-template-1.
+* For Name, type instance-template-1.
 
-For Location, Select Global.
+* For Location, Select Global.
 
-For Series, select E2.
+* For Series, select E2.
 
-Click Advanced options.
+* Click Advanced options.
 
-Click Networking.
+* Click Networking.
 
-For Network tags, specify lb-backend
+* For Network tags, **specify lb-backend**
 
