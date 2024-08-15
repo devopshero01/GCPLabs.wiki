@@ -1,1 +1,1 @@
-``[Lab](https://partner.cloudskillsboost.google/focuses/11632?parent=catalog)``
+[Lab](https://partner.cloudskillsboost.google/focuses/11632?parent=catalog)
